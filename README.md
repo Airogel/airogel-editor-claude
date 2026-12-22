@@ -26,7 +26,7 @@ Simulations and screenshots need the scene open in an Airogel Editor tab. Some f
 
 ## Your data
 
-The plugin sends your requests' project details, scripts, assets and settings to Airogel at `app.airogeledit.org`, using the account you sign in with. The plugin itself stores nothing and runs no code on your computer. See Airogel's [privacy policy](https://app.airogeledit.org/privacy) and [terms](https://app.airogeledit.org/terms).
+The plugin sends your requests' project details, scripts, assets and settings to Airogel at `app.airogeledit.org`, using the account you sign in with. The plugin runs no code on your computer. Airogel stores the projects, assets and support messages you create through it, as described in its [privacy policy](https://app.airogeledit.org/privacy) and [terms](https://app.airogeledit.org/terms).
 
 ## Help
 
