@@ -1,0 +1,16 @@
+{
+  "name": "airogel-editor",
+  "displayName": "Airogel Editor",
+  "version": "0.1.0",
+  "description": "Build, inspect and publish browser-based 3D games in Airogel Editor from a conversation with Claude.",
+  "author": { "name": "Airogel, Inc.", "url": "https://airogeledit.org/" },
+  "homepage": "https://airogeledit.org/",
+  "repository": "https://github.com/Airogel/airogel-editor-claude",
+  "license": "MIT",
+  "keywords": ["3d", "games", "game-development", "lua", "physics"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.airogeledit.org/docs/mcp-setup",
+  "supportUrl": "https://airogeledit.org/support",
+  "privacyPolicyUrl": "https://app.airogeledit.org/privacy",
+  "termsOfServiceUrl": "https://app.airogeledit.org/terms"
+}

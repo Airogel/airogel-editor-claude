@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "airogel-editor": {
+      "type": "http",
+      "url": "https://app.airogeledit.org/api/v1/mcp/claude"
+    }
+  }
+}
