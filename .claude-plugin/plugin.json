@@ -1,8 +1,8 @@
 {
   "name": "airogel-editor",
   "displayName": "Airogel Editor",
-  "version": "0.1.0",
-  "description": "Build, inspect and publish browser-based 3D games in Airogel Editor from a conversation with Claude.",
+  "version": "0.1.1",
+  "description": "Build 3D games in Airogel Editor with Claude. It can create, change, delete and publish your Airogel content, contact support, and use plan allowance or credit.",
   "author": { "name": "Airogel, Inc.", "url": "https://airogeledit.org/" },
   "homepage": "https://airogeledit.org/",
   "repository": "https://github.com/Airogel/airogel-editor-claude",
